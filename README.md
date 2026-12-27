@@ -25,7 +25,7 @@
 
 | 目录 | 内容 | 状态 |
 | --- | --- | --- |
-| [`syllabus/授课计划.md`](syllabus/授课计划.md) | 周次安排与学时结构 | 学时结构已录，周次表待录入 |
+| [`syllabus/授课计划.md`](syllabus/授课计划.md) | 周次安排、学时结构与编排说明 | 初排草案 v1（待课程团队核定） |
 | [`lessons/README.md`](lessons/README.md) | 理论课教案索引与模板 | 待课程团队补充 |
 | [`labs/实训目录.md`](labs/实训目录.md) | 15 项实训：项目编号、目标、低成本实施方案、器材 | 已录入完整 |
 | [`assignments/作业与报告模板.md`](assignments/作业与报告模板.md) | 作业与实训报告规范 | 已建 |
@@ -33,7 +33,7 @@
 
 ## 三、待课程团队补充的内容
 
-- [ ] 2026—2027 学年第一学期授课计划周次表（周次、课序、星期、内容、形式、作业）
+- [x] 2026—2027 学年第一学期授课计划周次表（周次、课序、星期、内容、形式、作业）
 - [ ] 各章理论教案（按 `lessons/_模板.md` 补齐）
 - [ ] 教材版本、考核比例（平时 / 期末）
 - [ ] 实训报告评分细则（如与通用模板不同）
@@ -68,3 +68,4 @@
 
 - [人体解剖学基础](https://github.com/vitming/human-anatomy-basics)
 - [药理学基础](https://github.com/vitming/pharmacology-basics)
+- [病理学基础](https://github.com/vitming/pathology-basics)
