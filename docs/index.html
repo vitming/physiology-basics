@@ -55,6 +55,12 @@
   footer{margin-top:52px;padding:26px 0 34px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
   @media (max-width:860px){.grid4,.res{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:30px}.hero{padding:40px 0 34px}}
 
+  /* 考核 */
+  .bar{display:flex;height:44px;border-radius:8px;overflow:hidden;margin:6px 0 10px;font-size:13px;color:#fff}
+  .bar .a{background:var(--teal);display:flex;align-items:center;padding-left:14px;font-weight:600}
+  .bar .b{background:#7fa9b1;display:flex;align-items:center;padding-left:14px;font-weight:600}
+  .bar .c{background:var(--accent);display:flex;align-items:center;padding-left:14px;font-weight:600}
+  .legend{display:flex;gap:24px;font-size:13px;color:var(--muted);flex-wrap:wrap}
   /* 计划表筛选与标签 */
   .filters{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
   .fbtn{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:5px 14px;font-size:13px;cursor:pointer;font-family:inherit}
@@ -88,6 +94,7 @@
   <a href="#team">教学团队</a>
   <a href="#labs">实训项目</a>
   <a href="#plan">授课计划</a>
+  <a href="#exam">考核方式</a>
   <a href="#res">学习资源</a>
 </div></nav>
 
@@ -116,7 +123,7 @@
     <div class="v" style="margin-bottom:10px">张森露</div>
     <div class="k">任课教师</div>
     <div class="v" style="font-weight:400;font-size:14px">周爱华 · 汪俊闻 · 黄颖 · 李丹</div>
-    <div class="note">具体班级任课安排以学院最新开课计划为准；教材版本与考核比例待课程团队补充后更新。</div>
+    <div class="note">具体班级任课安排以学院最新开课计划为准；教材版本待课程团队补充后更新。</div>
   </div>
 </section>
 
@@ -189,6 +196,23 @@
 <tr data-type="exam"><td class="c">15</td><td class="c">29</td><td class="c">4</td><td>期末复习与考核</td><td><span class="tag e">考核</span></td><td>—</td></tr>
 </tbody></table></div>
   <p class="note">初排草案 v1：理论 13 次 × 2 学时 = 26 学时，实训 15 次 × 2 学时 = 30 学时，第 15 周复习考核 4 学时，合计 60 学时；待课程团队对照课程标准核定。</p>
+</section>
+
+<section id="exam">
+  <div class="sec-head"><h2>考核方式</h2><span>Assessment</span></div>
+  <div class="card">
+    <div class="bar">
+      <div class="a" style="width:20%">平时成绩 20%</div>
+      <div class="b" style="width:30%">实训成绩 30%</div>
+      <div class="c" style="width:50%">期末考试成绩 50%</div>
+    </div>
+    <div class="legend">
+      <span>平时成绩：考勤、课堂提问、云教学平台、书面作业</span>
+      <span>实训成绩：实训表现与实训报告</span>
+      <span>期末考试：闭卷</span>
+    </div>
+    <div class="note">实训评价（计入实训成绩 30%）：操作与结果 50% + 实训报告 30% + 课堂表现与职业素养 20%。</div>
+  </div>
 </section>
 
 <section id="res">
